@@ -6,18 +6,18 @@
 
 Works with Fitbit Air via Google Health and Apple Health. Not affiliated with Google, Fitbit or Apple.
 
-## Why I built this
+## Why this project exists
 
-**A real moment.** A friend showed me the scores their Whoop gives every morning: recovery, strain and sleep, each one explained. My Fitbit Air has the same kind of sensors, but its app showed none of that. I wanted the same insight from the band I already wear, without a subscription.
+**A real moment.** A friend showed the author the scores their Whoop gives every morning: recovery, strain and sleep, each one explained. The author's Fitbit Air has the same kind of sensors, but its app showed none of that. The author wanted the same insight from the band already on their wrist, without a subscription.
 
-**What I had to work with:**
+**What the author had to work with:**
 
 - the raw readings the Fitbit Air already records: heart rate, sleep, SpO2 and skin temperature
 - access to them through Google Health and Apple Health
 
-**How I approached it, as a product manager.** In my AI projects, discovery starts from real-life inputs, not from the tool.
+**How the author approached it, as a product manager.** In the author's AI projects, discovery starts from real-life inputs, not from the tool.
 
-1. **Discovery:** I compared what my friend's scores showed with what the Fitbit app shows, and listed the gaps: recovery, all-day strain, and plain explanations.
+1. **Discovery:** the author compared what the friend's scores showed with what the Fitbit app shows, and listed the gaps: recovery, all-day strain, and plain explanations.
 2. **Definition of done:**
    - daily scores, computed on the phone
    - every number explained like a lab result
@@ -25,7 +25,7 @@ Works with Fitbit Air via Google Health and Apple Health. Not affiliated with Go
 3. **Build with AI:** built with Claude Code.
 4. **Iterate with real use:** v1.1 added a coach, v1.2 blood pressure and metabolic signals, and v1.3 re-ordered the Today screen.
 
-**The result:** my own band now gives me the scores my friend showed me, explained in plain words.
+**The result:** the author's own band now gives the scores the friend showed, explained in plain words.
 
 ## New in v1.3 · Today, re-ordered
 
